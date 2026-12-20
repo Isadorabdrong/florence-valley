@@ -169,15 +169,6 @@ A música (uma faixa por estação e o tema do menu) e os efeitos sonoros també
 - [Direção de arte](docs/ART_DIRECTION.md): paleta e regras visuais
 - [Changelog](CHANGELOG.md)
 
-## Publicar no GitHub
-
-O projeto já é um repositório git com o commit inicial. Para publicá-lo:
-
-1. Entre na sua conta do GitHub pelo terminal (uma vez só): `gh auth login`.
-2. Na pasta do projeto, crie o repositório e envie o código: `gh repo create florence-valley --public --source . --push` (troque `--public` por `--private` se preferir).
-3. Para disponibilizar os executáveis, gere os builds e crie uma *release*: `gh release create v1.0.0 builds/macos/FlorenceValley.zip builds/windows/FlorenceValley.exe --title "Florence Valley 1.0.0" --notes-file CHANGELOG.md`.
-
-A pasta `builds/` não vai para o repositório (está no `.gitignore`); os executáveis ficam só nas *releases*.
 
 ## Licença
 
